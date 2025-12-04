@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services - BrightSmile Dental</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary-color: #0d6efd;
+            --secondary-color: #00c9b7;
+            --dark-color: #1a2332;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        .navbar {
+            background: linear-gradient(135deg, var(--dark-color) 0%, #2d3e50 100%);
+            padding: 1rem 0;
+            box-shadow: 0 2px 15px rgba(0,0,0,0.1);
+        }
+        
+        .navbar-brand {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: white !important;
+        }
+        
+        .nav-link {
+            color: rgba(255,255,255,0.85) !important;
+            margin: 0 0.5rem;
+            transition: all 0.3s;
+        }
+        
+        .nav-link:hover {
+            color: var(--secondary-color) !important;
+            transform: translateY(-2px);
+        }
+        
+        .page-header {
+            background: linear-gradient(135deg, rgba(13, 110, 253, 0.95) 0%, rgba(0, 201, 183, 0.9) 100%),
+                        url('https://images.unsplash.com/photo-1606811971618-4486d14f3f99?w=1200') center/cover;
+            padding: 8rem 0 4rem;
+            color: white;
+            text-align: center;
+        }
+        
+        .page-header h1 {
+            font-size: 3.5rem;
+            font-weight: 800;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+        }
+        
+        .section-padding {
+            padding: 5rem 0;
+        }
+        
+        .service-card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+            transition: all 0.3s;
+            height: 100%;
+            border: none;
+        }
+        
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+        }
+        
+        .service-img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+        }
+        
+        .service-body {
+            padding: 2rem;
+        }
+        
+        .service-icon {
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 1.5rem;
+            font-size: 1.5rem;
+            color: white;
+        }
+        
+        .btn-custom {
+            padding: 12px 30px;
+            border-radius: 50px;
+            font-weight: 600;
+            transition: all 0.3s;
+        }
+        
+        .pricing-card {
+            background: white;
+            border-radius: 15px;
+            padding: 2.5rem;
+            text-align: center;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+            transition: all 0.3s;
+            height: 100%;
+        }
+        
+        .pricing-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+        }
+        
+        .pricing-card.featured {
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            color: white;
+            transform: scale(1.05);
+        }
+        
+        .pricing-card.featured:hover {
+            transform: scale(1.08);
+        }
+        
+        .price {
+            font-size: 3rem;
+            font-weight: 800;
+            margin: 1.5rem 0;
+        }
+        
+        .price span {
+            font-size: 1.5rem;
+            font-weight: 400;
+        }
+        
+        .features-list {
+            list-style: none;
+            padding: 0;
+            margin: 2rem 0;
+        }
+        
+        .features-list li {
+            padding: 0.75rem 0;
+            border-bottom: 1px solid rgba(0,0,0,0.1);
+        }
+        
+        .pricing-card.featured .features-list li {
+            border-bottom: 1px solid rgba(255,255,255,0.2);
+        }
+        
+        .cta-section {
+            background: linear-gradient(135deg, var(--dark-color) 0%, #2d3e50 100%);
+            color: white;
+            padding: 5rem 0;
+            text-align: center;
+        }
+        
+        footer {
+            background: var(--dark-color);
+            color: white;
+            padding: 3rem 0 1rem;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="fas fa-tooth"></i> BrightSmile Dental
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="services.html">Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link btn btn-outline-light ms-3 px-4" href="#contact">Book Appointment</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Our Services</h1>
+            <p class="lead">Comprehensive dental care for the whole family</p>
+        </div>
+    </section>
+
+    <!-- Services Grid -->
+    <section class="section-padding">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="display-4 fw-bold">What We Offer</h2>
+                <p class="lead text-muted">Professional dental treatments tailored to your needs</p>
+            </div>
+            <div class="row g-4 mb-5">
+                <div class="col-md-6 col-lg-4">
+                    <div class="service-card">
+                        <img src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?w=600" alt="General Dentistry" class="service-img">
+                        <div class="service-body">
+                            <div class="service-icon">
+                                <i class="fas fa-tooth"></i>
+                            </div>
+                            <h4 class="mb-3">General Dentistry</h4>
+                            <p class="text-muted mb-4">Routine check-ups, cleanings, fillings, and preventive care to maintain your oral health.</p>
+                            <a href="#" class="btn btn-primary btn-custom">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="service-card">
+                        <img src="https://images.unsplash.com/photo-1598256989800-fe5f95da9787?w=600" alt="Cosmetic Dentistry" class="service-img">
+                        <div class="service-body">
+                            <div class="service-icon">
+                                <i class="fas fa-smile"></i>
+                            </div>
+                            <h4 class="mb-3">Cosmetic Dentistry</h4>
+                            <p class="text-muted mb-4">Teeth whitening, veneers, and smile makeovers to enhance your appearance and confidence.</p>
+                            <a href="#" class="btn btn-primary btn-custom">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="service-card">
+                        <img src="https://images.unsplash.com/photo-1588776814546-daab30f310ce?w=600" alt="Orthodontics" class="service-img">
+                        <div class="service-body">
+                            <div class="service-icon">
+                                <i class="fas fa-teeth"></i>
+                            </div>
+                            <h4 class="mb-3">Orthodontics</h4>
+                            <p class="text-muted mb-4">Braces and Invisalign treatments to straighten teeth and correct bite issues.</p>
+                            <a href="#" class="btn btn-primary btn-custom">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="service-card">
+                        <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?w=600" alt="Dental Implants" class="service-img">
+                        <div class="service-body">
+                            <div class="service-icon">
+                                <i class="fas fa-user-md"></i>
+                            </div>
+                            <h4 class="mb-3">Dental Implants</h4>
+                            <p class="text-muted mb-4">Permanent tooth replacement solutions that look and function like natural teeth.</p>
+                            <a href="#" class="btn btn-primary btn-custom">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="service-card">
+                        <img src="https://images.unsplash.com/photo-1606811971618-4486d14f3f99?w=600" alt="Root Canal" class="service-img">
+                        <div class="service-body">
+                            <div class="service-icon">
+                                <i class="fas fa-heartbeat"></i>
+                            </div>
+                            <h4 class="mb-3">Root Canal Therapy</h4>
+                            <p class="text-muted mb-4">Advanced endodontic treatments to save infected teeth and relieve pain.</p>
+                            <a href="#" class="btn btn-primary btn-custom">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="service-card">
+                        <img src="https://images.unsplash.com/photo-1626736985932-b1a2045a98f1?w=600" alt="Emergency Care" class="service-img">
+                        <div class="service-body">
+                            <div class="service-icon">
+                                <i class="fas fa-ambulance"></i>
+                            </div>
+                            <h4 class="mb-3">Emergency Care</h4>
+                            <p class="text-muted mb-4">Same-day appointments for dental emergencies and urgent care needs.</p>
+                            <a href="#" class="btn btn-primary btn-custom">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technology Section -->
+    <section class="section-padding bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="display-4 fw-bold">Advanced Technology</h2>
+                <p class="lead text-muted">State-of-the-art equipment for superior care</p>
+            </div>
+            <div class="row g-4 align-items-center mb-5">
+                <div class="col-md-6">
+                    <img src="https://images.unsplash.com/photo-1598531228433-d9f0bb32c1e5?w=600" alt="Dental Technology" class="about-img" style="border-radius: 15px; box-shadow: 0 10px 40px rgba(0,0,0,0.1); width: 100%;">
+                </div>
+                <div class="col-md-6">
+                    <div class="mb-4">
+                        <h4><i class="fas fa-x-ray text-primary me-3"></i>Digital X-Rays</h4>
+                        <p class="text-muted">90% less radiation exposure with instant, high-resolution imaging for accurate diagnosis.</p>
+                    </div>
+                    <div class="mb-4">
+                        <h4><i class="fas fa-crown text-primary me-3"></i>CEREC Same-Day Crowns</h4>
+                        <p class="text-muted">Get custom ceramic crowns designed and placed in a single appointment with precision 3D technology.</p>
+                    </div>
+                    <div class="mb-4">
+                        <h4><i class="fas fa-desktop text-primary me-3"></i>Intraoral Cameras</h4>
+                        <p class="text-muted">See what we see with detailed close-up views of your teeth on screen during your appointment.</p>
+                    </div>
+                    <div>
+                        <h4><i class="fas fa-wind text-primary me-3"></i>Laser Dentistry</h4>
+                        <p class="text-muted">Minimally invasive treatments with faster healing times and improved patient comfort.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <h2 class="display-4 fw-bold mb-4">Ready to Transform Your Smile?</h2>
+            <p class="lead mb-4">Schedule your consultation today and take the first step towards a healthier, brighter smile.</p>
+            <a href="#" class="btn btn-light btn-lg btn-custom me-3">Book Appointment</a>
+            <a href="#" class="btn btn-outline-light btn-lg btn-custom">Call Us Now</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <h5 class="mb-3"><i class="fas fa-tooth"></i> BrightSmile Dental</h5>
+                    <p>Providing exceptional dental care with a personal touch since 2008.</p>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5 class="mb-3">Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html" class="text-white-50 text-decoration-none">Home</a></li>
+                        <li><a href="about.html" class="text-white-50 text-decoration-none">About Us</a></li>
+                        <li><a href="services.html" class="text-white-50 text-decoration-none">Services</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5 class="mb-3">Contact Us</h5>
+                    <p><i class="fas fa-map-marker-alt"></i> 123 Dental Street, City, ST 12345</p>
+                    <p><i class="fas fa-phone"></i> (555) 123-4567</p>
+                    <p><i class="fas fa-envelope"></i> info@brightsmile.com</p>
+                </div>
+            </div>
+            <hr class="bg-light">
+            <div class="text-center py-3">
+                <p class="mb-0">&copy; 2024 BrightSmile Dental. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
